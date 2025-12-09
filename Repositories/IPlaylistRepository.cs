@@ -1,6 +1,6 @@
-using lab3.Models;
+using lab4.Models;
 
-namespace lab3.Repositories
+namespace lab4.Repositories
 {
     public interface IPlaylistRepository
     {

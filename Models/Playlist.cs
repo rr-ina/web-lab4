@@ -1,4 +1,4 @@
-namespace lab3.Models
+namespace lab4.Models
 {
 
     public class Playlist

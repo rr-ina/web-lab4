@@ -4,11 +4,11 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
-using lab3.Data;
+using lab4.Data;
 
 #nullable disable
 
-namespace lab3.Migrations
+namespace lab4.Migrations
 {
     [DbContext(typeof(AppDbContext))]
     [Migration("20251123183425_InitialCreate")]
@@ -24,7 +24,7 @@ namespace lab3.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
-            modelBuilder.Entity("lab3.Models.Playlist", b =>
+            modelBuilder.Entity("lab4.Models.Playlist", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -46,7 +46,7 @@ namespace lab3.Migrations
                     b.ToTable("Playlists");
                 });
 
-            modelBuilder.Entity("lab3.Models.Song", b =>
+            modelBuilder.Entity("lab4.Models.Song", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()

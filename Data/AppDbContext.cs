@@ -1,7 +1,7 @@
-using lab3.Models;
+using lab4.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace lab3.Data
+namespace lab4.Data
 {
     public class AppDbContext : DbContext
     {

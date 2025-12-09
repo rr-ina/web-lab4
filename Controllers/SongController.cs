@@ -1,9 +1,9 @@
-using lab3.DTOs;        
-using lab3.Models;      
-using lab3.Repositories;
+using lab4.DTOs;        
+using lab4.Models;      
+using lab4.Repositories;
 using Microsoft.AspNetCore.Mvc;
 
-namespace lab3.Controllers
+namespace lab4.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

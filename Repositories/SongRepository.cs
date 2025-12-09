@@ -1,9 +1,9 @@
 using Microsoft.EntityFrameworkCore;
-using lab3.Data;
-using lab3.Models;
+using lab4.Data;
+using lab4.Models;
 using Microsoft.Extensions.Configuration;
 
-namespace lab3.Repositories
+namespace lab4.Repositories
 {
     public class SongRepository : ISongRepository
     {

@@ -1,7 +1,7 @@
-using lab3.Models;
-using lab3.Repositories;
+using lab4.Models;
+using lab4.Repositories;
 using Microsoft.AspNetCore.Mvc;
-using lab3.DTOs;
+using lab4.DTOs;
 
 namespace lab1.Controllers
 {

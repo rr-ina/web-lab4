@@ -2,9 +2,9 @@
 using Microsoft.EntityFrameworkCore; 
 using FluentValidation;
 using FluentValidation.AspNetCore; 
-using lab3.Data;
-using lab3.Repositories;  
-using lab3.Validators;
+using lab4.Data;
+using lab4.Repositories;  
+using lab4.Validators;
 
 var builder = WebApplication.CreateBuilder(args);
 

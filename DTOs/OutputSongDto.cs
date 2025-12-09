@@ -1,4 +1,4 @@
-namespace lab3.DTOs
+namespace lab4.DTOs
 {
     public class OutputSongDto
     {

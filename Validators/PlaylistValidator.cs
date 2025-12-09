@@ -1,7 +1,7 @@
 using FluentValidation;
-using lab3.DTOs;
+using lab4.DTOs;
 
-namespace lab3.Validators
+namespace lab4.Validators
 {
     public class PlaylistValidator : AbstractValidator<CreatePlaylistDto>
     {
